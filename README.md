@@ -59,7 +59,7 @@ I care more about knowing things deeply than having a long list of logos on my p
 **[depdoctor](https://github.com/TejasLamba2006/depdoctor)** checks which dependencies you can safely update. Handles npm, yarn, pnpm, and bun. Semantic versioning, major version warnings, the works. I got tired of doing this by hand so I wrote a tool for it.
 [![npm](https://img.shields.io/npm/dt/depdoctor?style=flat-square&color=7c3aed)](https://www.npmjs.com/package/depdoctor)
 
-**[discord-lavalink](https://github.com/TejasLamba2006/discord-lavalink)** is a type-safe library connecting Discord.js to Lavalink audio servers. Wrote it in 2 hours because every existing option was either untyped or overengineered. 180+ stars.
+**[discord-lavalink](https://github.com/TejasLamba2006/discord-lavalink)** is a type-safe library connecting Discord.js to Lavalink audio servers. Wrote it in 2 hours because every existing option was either untyped or overengineered.
 
 **[PokeClassifier](https://github.com/TejasLamba2006/PokeClassfier)** analyzes your face and matches you with a Pokemon. Google Cloud Vision for expression detection, Gemini for personality inference. Has Stripe integration because someone asked for premium.
 
