@@ -68,24 +68,27 @@ I care more about knowing things deeply than having a long list of logos on my p
 
 ## Open source
 
-Merged upstream fixes and features across AI/ML infrastructure, security, and developer tooling (60+ PRs merged in November 2026 alone):
+85 pull requests merged across 14 public repos in November 2026. [GitHub merge list](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ATejasLamba2006+is%3Amerged+merged%3A2026-11-01..2026-11-30).
 
 **RAG, research, and agent runtimes (merged)**
-- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) (9.7k stars): 20 merged PRs (plus 46 approved in queue) across downloader egress enforcement, toast/path secret redaction, multi-header `X-Real-IP` rate limiting, CSRF disconnect handling, SQLCipher rekey skip diagnostics, 34-engine cleanup invariants, and deterministic linear-scan tests.
-- [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) (8.1k stars): 10 merged PRs cutting 12,279 false loop-guard errors across 964 session traces, plus Hermes gateway/cron CWD isolation, JSONL tail-read filtering, `absent_tool` learning, and Windows launcher fixes.
-- [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (27.1k stars): Added danda (`U+0964`, `U+0965`) sentence boundary support so Hindi, Marathi, and Bengali documents actually split into chunks.
-- [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) (61k stars): Fixed stale FAQ anchor links after the Enterprise-to-AMP rename.
+- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) (9.7k stars): 41 merged PRs across downloader egress policy, log redaction, SQLCipher, and RAG indexing. 68 open, including 2 with maintainer approval.
+- [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) (8.3k stars): 10 merged PRs cutting 12,279 false loop-guard errors across 964 session traces, plus Hermes gateway/cron CWD isolation, JSONL tail-read filtering, `absent_tool` learning, and Windows launcher fixes.
+- [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (27.1k stars): Added danda (`U+0964`, `U+0965`) sentence boundary support so Hindi, Marathi, and Bengali documents split into chunks.
+- [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) (61.4k stars): Fixed stale FAQ anchor links after the Enterprise-to-AMP rename.
 
 **SDKs, CLIs, and MCP servers (merged)**
-- [marimo-team/marimo](https://github.com/marimo-team/marimo) (23.7k stars): Rejected out-of-range `--port` CLI values outside `0-65535` up front.
+- [dlt-hub/dlt](https://github.com/dlt-hub/dlt) (6.2k stars): [PR #4680](https://github.com/dlt-hub/dlt/pull/4680) preserved columns introduced in later files when opening local Arrow datasets.
+- [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) (10.6k stars): [PR #8917](https://github.com/Flagsmith/flagsmith/pull/8917) blocked variant changes during live experiments without blocking unrelated metadata edits.
+- [marimo-team/marimo](https://github.com/marimo-team/marimo) (23.8k stars): Rejected out-of-range `--port` values up front.
 - [huggingface/huggingface_hub](https://github.com/huggingface/huggingface_hub) (4.1k stars): Added `diff_url` to `DiscussionWithDetails` and updated `hf discussions diff` to fetch it when inline diffs are omitted.
-- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) (6.1k stars): Stripped raw Confluence macro parameter tags from exported Markdown.
-- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) (3.5k stars): Fixed Shared Drive to My Drive root copies in `copy_drive_file`.
-- [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) (1.9k stars): 4 merged PRs covering Gemini model discovery filtering, speech-model download timeouts, live ingest slot leaks, and `X-Forwarded-For` IP spoofing.
-- [heymrun/heym](https://github.com/heymrun/heym) (1.8k stars), [BistaDinesh03/critique](https://github.com/BistaDinesh03/critique) (20 merged PRs), [pgalko/BambooAI](https://github.com/pgalko/BambooAI).
+- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) (6.2k stars): Kept Confluence macro parameters out of exported Markdown.
+- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) (3.6k stars): Fixed Shared Drive to My Drive root copies in `copy_drive_file`.
+- [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) (2.1k stars): 4 merged PRs covering model discovery, download timeouts, live ingest cleanup, and client IP handling.
+- [heymrun/heym](https://github.com/heymrun/heym) (1.9k stars), [BistaDinesh03/critique](https://github.com/BistaDinesh03/critique) (20 merged PRs), [pgalko/BambooAI](https://github.com/pgalko/BambooAI).
 
-**Open PRs under review**
-- [vllm-project/vllm](https://github.com/vllm-project/vllm), [huggingface/transformers](https://github.com/huggingface/transformers), [Aider-AI/aider](https://github.com/Aider-AI/aider), [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy), [microsoft/TypeChat](https://github.com/microsoft/TypeChat), [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith), [payloadcms/payload](https://github.com/payloadcms/payload), [getsentry/sentry-python](https://github.com/getsentry/sentry-python), [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk), [dlt-hub/dlt](https://github.com/dlt-hub/dlt), [reflex-dev/reflex](https://github.com/reflex-dev/reflex), [sandbox-quantum/switch](https://github.com/sandbox-quantum/switch), [simonw/llm](https://github.com/simonw/llm), [decolua/9router](https://github.com/decolua/9router).
+**Open PRs**
+- 129 open PRs in public upstream repos as of November 30, including [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) (68), [Strands Harness SDK](https://github.com/strands-agents/harness-sdk) (7), [Payload](https://github.com/payloadcms/payload) (5), [Flagsmith](https://github.com/Flagsmith/flagsmith) (3), [dlt](https://github.com/dlt-hub/dlt) (3), and [Switch](https://github.com/sandbox-quantum/switch) (3).
+- Also open: [vLLM](https://github.com/vllm-project/vllm), [Transformers](https://github.com/huggingface/transformers), [Aider](https://github.com/Aider-AI/aider), [DSPy](https://github.com/stanfordnlp/dspy), [TypeChat](https://github.com/microsoft/TypeChat), [Sentry Python](https://github.com/getsentry/sentry-python), [Reflex](https://github.com/reflex-dev/reflex), [LLM](https://github.com/simonw/llm), and [9Router](https://github.com/decolua/9router).
 
 **Earlier**
 - [Wurst7](https://github.com/Wurst-Imperium/Wurst7) (1.4k stars): 4 merged feature and bugfix PRs.
@@ -103,6 +106,7 @@ I run a decent chunk of my life on Minecraft servers. These are actually running
 
 ## Awards
 
+- [Flip the Switch](https://lnkd.in/p/gvHtRnvP), WeMakeDevs x Switch AI (Nov 2026). Top 20 winner, Open Source Track 03.
 - CallKaro AI CEO Spot Award ("Hacking Things Up", Nov 2026) for rapid voice-agent deployments and internal security engineering.
 - WeMakeDevs x Wispr Flow Challenge (Oct 2026). Winner ($100 daily prize) for Clementine.
 - Fintechstico V7.0, NSUT Delhi (Consilium'26). 1st place out of 3,093 registrations (Two Strands: unified payment scam and loan default risk engine).
