@@ -68,10 +68,10 @@ I care more about knowing things deeply than having a long list of logos on my p
 
 ## Open source
 
-85 pull requests merged across 14 public repos in November 2026. [GitHub merge list](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ATejasLamba2006+is%3Amerged+merged%3A2026-11-01..2026-11-30).
+85 pull requests merged across 14 public repos in November 2026, and 10 more in the first week of December. [GitHub merge list](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ATejasLamba2006+is%3Amerged).
 
 **RAG, research, and agent runtimes (merged)**
-- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) (9.7k stars): 41 merged PRs across downloader egress policy, log redaction, SQLCipher, and RAG indexing. 68 open, including 2 with maintainer approval.
+- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) (9.7k stars): 48 merged PRs across downloader egress policy, log redaction, SQLCipher, and RAG indexing. 61 open, 3 with maintainer approval.
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) (8.3k stars): 10 merged PRs cutting 12,279 false loop-guard errors across 964 session traces, plus Hermes gateway/cron CWD isolation, JSONL tail-read filtering, `absent_tool` learning, and Windows launcher fixes.
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (27.1k stars): Added danda (`U+0964`, `U+0965`) sentence boundary support so Hindi, Marathi, and Bengali documents split into chunks.
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) (61.4k stars): Fixed stale FAQ anchor links after the Enterprise-to-AMP rename.
@@ -83,11 +83,12 @@ I care more about knowing things deeply than having a long list of logos on my p
 - [huggingface/huggingface_hub](https://github.com/huggingface/huggingface_hub) (4.1k stars): Added `diff_url` to `DiscussionWithDetails` and updated `hf discussions diff` to fetch it when inline diffs are omitted.
 - [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) (6.2k stars): Kept Confluence macro parameters out of exported Markdown.
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) (3.6k stars): Fixed Shared Drive to My Drive root copies in `copy_drive_file`.
-- [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) (2.1k stars): 4 merged PRs covering model discovery, download timeouts, live ingest cleanup, and client IP handling.
+- [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) (2.2k stars): 5 merged PRs covering model discovery, download timeouts, live ingest cleanup, client IP handling, and certifi CA loading for model downloads.
+- [lestercorderomurillo/macos-tahoe-liquid-kde](https://github.com/lestercorderomurillo/macos-tahoe-liquid-kde) (351 stars): Launcher search results can be dragged onto the Dock, and Control Center skips null tray children when collecting glyphs.
 - [heymrun/heym](https://github.com/heymrun/heym) (1.9k stars), [BistaDinesh03/critique](https://github.com/BistaDinesh03/critique) (20 merged PRs), [pgalko/BambooAI](https://github.com/pgalko/BambooAI).
 
 **Open PRs**
-- 129 open PRs in public upstream repos as of November 30, including [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) (68), [Strands Harness SDK](https://github.com/strands-agents/harness-sdk) (7), [Payload](https://github.com/payloadcms/payload) (5), [Flagsmith](https://github.com/Flagsmith/flagsmith) (3), [dlt](https://github.com/dlt-hub/dlt) (3), and [Switch](https://github.com/sandbox-quantum/switch) (3).
+- 121 open PRs in public upstream repos as of December 7, including [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) (61), [Strands Harness SDK](https://github.com/strands-agents/harness-sdk) (7), [Payload](https://github.com/payloadcms/payload) (5), [MCP Atlassian](https://github.com/sooperset/mcp-atlassian) (5), [Flagsmith](https://github.com/Flagsmith/flagsmith) (3), [dlt](https://github.com/dlt-hub/dlt) (3), and [Switch](https://github.com/sandbox-quantum/switch) (3).
 - Also open: [vLLM](https://github.com/vllm-project/vllm), [Transformers](https://github.com/huggingface/transformers), [Aider](https://github.com/Aider-AI/aider), [DSPy](https://github.com/stanfordnlp/dspy), [TypeChat](https://github.com/microsoft/TypeChat), [Sentry Python](https://github.com/getsentry/sentry-python), [Reflex](https://github.com/reflex-dev/reflex), [LLM](https://github.com/simonw/llm), and [9Router](https://github.com/decolua/9router).
 
 **Earlier**
