@@ -68,10 +68,10 @@ I care more about knowing things deeply than having a long list of logos on my p
 
 ## Open source
 
-85 pull requests merged across 14 public repos in November 2026, and 10 more in the first week of December. [GitHub merge list](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ATejasLamba2006+is%3Amerged).
+113 pull requests merged across 18 public repos since November 2026 (176 in total across 34 repos). [GitHub merge list](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ATejasLamba2006+is%3Amerged).
 
 **RAG, research, and agent runtimes (merged)**
-- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) (9.7k stars): 48 merged PRs across downloader egress policy, log redaction, SQLCipher, and RAG indexing. 61 open, 3 with maintainer approval.
+- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) (9.7k stars): 63 merged PRs across downloader egress policy, log redaction, SQLCipher, and RAG indexing. 46 open, 2 with maintainer approval.
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) (8.3k stars): 10 merged PRs cutting 12,279 false loop-guard errors across 964 session traces, plus Hermes gateway/cron CWD isolation, JSONL tail-read filtering, `absent_tool` learning, and Windows launcher fixes.
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (27.1k stars): Added danda (`U+0964`, `U+0965`) sentence boundary support so Hindi, Marathi, and Bengali documents split into chunks.
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) (61.4k stars): Fixed stale FAQ anchor links after the Enterprise-to-AMP rename.
@@ -85,10 +85,14 @@ I care more about knowing things deeply than having a long list of logos on my p
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) (3.6k stars): Fixed Shared Drive to My Drive root copies in `copy_drive_file`.
 - [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) (2.2k stars): 5 merged PRs covering model discovery, download timeouts, live ingest cleanup, client IP handling, and certifi CA loading for model downloads.
 - [lestercorderomurillo/macos-tahoe-liquid-kde](https://github.com/lestercorderomurillo/macos-tahoe-liquid-kde) (351 stars): Launcher search results can be dragged onto the Dock, and Control Center skips null tray children when collecting glyphs.
+- [miniflux/v2](https://github.com/miniflux/v2) (10k stars): The Matrix integration now logs out after each push, so the bot account stops collecting one new device per notification.
+- [inducer/pudb](https://github.com/inducer/pudb) (3.3k stars): `pudb.pm()` falls back to the last unhandled exception, so it opens the debugger from `sys.excepthook` and the REPL.
+- [Teekeks/pyTwitchAPI](https://github.com/Teekeks/pyTwitchAPI): `SharedChatOnlyCurrent` stopped blocking every chat command outside shared chat.
 - [heymrun/heym](https://github.com/heymrun/heym) (1.9k stars), [BistaDinesh03/critique](https://github.com/BistaDinesh03/critique) (20 merged PRs), [pgalko/BambooAI](https://github.com/pgalko/BambooAI).
 
 **Open PRs**
-- 121 open PRs in public upstream repos as of December 7, including [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) (61), [Strands Harness SDK](https://github.com/strands-agents/harness-sdk) (7), [Payload](https://github.com/payloadcms/payload) (5), [MCP Atlassian](https://github.com/sooperset/mcp-atlassian) (5), [Flagsmith](https://github.com/Flagsmith/flagsmith) (3), [dlt](https://github.com/dlt-hub/dlt) (3), and [Switch](https://github.com/sandbox-quantum/switch) (3).
+- 143 open PRs in public upstream repos as of December 8, including [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) (46), [Strands Harness SDK](https://github.com/strands-agents/harness-sdk) (7), [Payload](https://github.com/payloadcms/payload) (5), [MCP Atlassian](https://github.com/sooperset/mcp-atlassian) (5), [Flagsmith](https://github.com/Flagsmith/flagsmith) (3), [dlt](https://github.com/dlt-hub/dlt) (3), and [Switch](https://github.com/sandbox-quantum/switch) (3).
+- Recent bug fixes awaiting review in [Chatbox](https://github.com/chatboxai/chatbox), [Zellij](https://github.com/zellij-org/zellij), [Radix Primitives](https://github.com/radix-ui/primitives), [UnoCSS](https://github.com/unocss/unocss), [espanso](https://github.com/espanso/espanso), [tig](https://github.com/jonas/tig), [ESPHome](https://github.com/esphome/esphome), [pendulum](https://github.com/python-pendulum/pendulum), and [zarr-python](https://github.com/zarr-developers/zarr-python).
 - Also open: [vLLM](https://github.com/vllm-project/vllm), [Transformers](https://github.com/huggingface/transformers), [Aider](https://github.com/Aider-AI/aider), [DSPy](https://github.com/stanfordnlp/dspy), [TypeChat](https://github.com/microsoft/TypeChat), [Sentry Python](https://github.com/getsentry/sentry-python), [Reflex](https://github.com/reflex-dev/reflex), [LLM](https://github.com/simonw/llm), and [9Router](https://github.com/decolua/9router).
 
 **Earlier**
