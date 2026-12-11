@@ -68,18 +68,26 @@ I care more about knowing things deeply than having a long list of logos on my p
 
 ## Open source
 
-122 pull requests merged across 19 public repos since November 2026 (185 in total across 35 repos). [GitHub merge list](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ATejasLamba2006+is%3Amerged).
+137 pull requests merged across 27 public repos since November 2026 (200 in total across 43 repos). [GitHub merge list](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ATejasLamba2006+is%3Amerged).
 
 **RAG, research, and agent runtimes (merged)**
-- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) (9.7k stars): 69 merged PRs across downloader egress policy, log redaction, SQLCipher, and RAG indexing. 40 open, 2 with maintainer approval.
+- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) (9.8k stars): 74 merged PRs across downloader egress policy, log redaction, SQLCipher, and RAG indexing. 35 open, 1 with maintainer approval.
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) (8.3k stars): 10 merged PRs cutting 12,279 false loop-guard errors across 964 session traces, plus Hermes gateway/cron CWD isolation, JSONL tail-read filtering, `absent_tool` learning, and Windows launcher fixes.
+- [microsoft/TypeChat](https://github.com/microsoft/TypeChat) (8.7k stars): [PR #542](https://github.com/microsoft/TypeChat/pull/542) kept literal `__proto__` fields in validated JSON and stripped nulls inside nested arrays.
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (27.1k stars): Added danda (`U+0964`, `U+0965`) sentence boundary support so Hindi, Marathi, and Bengali documents split into chunks.
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) (61.4k stars): Fixed stale FAQ anchor links after the Enterprise-to-AMP rename.
 
 **SDKs, CLIs, and MCP servers (merged)**
-- [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) (9.4k stars): Bedrock throttling and connection errors now map to the SDK's own error types, and `redactedContent` bytes are base64-encoded in stream event JSON.
+- [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) (9.5k stars): Bedrock throttling and connection errors now map to the SDK's own error types, `redactedContent` bytes are base64-encoded in stream event JSON, storage views reject empty keys in Python and TypeScript, and `streamAggregated` resets per-block state after malformed tool input.
 - [dlt-hub/dlt](https://github.com/dlt-hub/dlt) (6.2k stars): [PR #4680](https://github.com/dlt-hub/dlt/pull/4680) preserved columns introduced in later files when opening local Arrow datasets.
 - [Flagsmith/flagsmith](https://github.com/Flagsmith/flagsmith) (10.6k stars): [PR #8917](https://github.com/Flagsmith/flagsmith/pull/8917) blocked variant changes during live experiments without blocking unrelated metadata edits.
+- [henrygd/beszel](https://github.com/henrygd/beszel) (28k stars): [PR #3001](https://github.com/henrygd/beszel/pull/3001) made the agent accept ICMP echo replies padded past the sent payload.
+- [radix-ui/primitives](https://github.com/radix-ui/primitives) (19.8k stars): [PR #4332](https://github.com/radix-ui/primitives/pull/4332) kept the Popper virtual anchor after a React Activity hide and show.
+- [unionai-oss/pandera](https://github.com/unionai-oss/pandera) (4.6k stars): `drop_invalid_rows` now handles multiple and combined nested columns in the Polars and Narwhals backends.
+- [threlte/threlte](https://github.com/threlte/threlte) (3.4k stars): `TransformControls` drags correctly when given the `object` prop.
+- [stefanzweifel/git-auto-commit-action](https://github.com/stefanzweifel/git-auto-commit-action) (2.6k stars): An uncommitted merge is kept when the job is already on the target branch.
+- [jazzband/django-constance](https://github.com/jazzband/django-constance) (1.9k stars): Fixed a `MemoryBackend` deadlock when a `config_updated` receiver reads config.
+- [python-social-auth/social-core](https://github.com/python-social-auth/social-core): The generated username survives when a partial pipeline resumes.
 - [marimo-team/marimo](https://github.com/marimo-team/marimo) (23.8k stars): Rejected out-of-range `--port` values up front.
 - [huggingface/huggingface_hub](https://github.com/huggingface/huggingface_hub) (4.1k stars): Added `diff_url` to `DiscussionWithDetails` and updated `hf discussions diff` to fetch it when inline diffs are omitted.
 - [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) (6.2k stars): Kept Confluence macro parameters out of exported Markdown.
@@ -92,9 +100,9 @@ I care more about knowing things deeply than having a long list of logos on my p
 - [heymrun/heym](https://github.com/heymrun/heym) (1.9k stars), [BistaDinesh03/critique](https://github.com/BistaDinesh03/critique) (20 merged PRs), [pgalko/BambooAI](https://github.com/pgalko/BambooAI).
 
 **Open PRs**
-- 144 open PRs in public upstream repos as of December 9, including [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) (40), [Strands Harness SDK](https://github.com/strands-agents/harness-sdk) (5), [Payload](https://github.com/payloadcms/payload) (5), [MCP Atlassian](https://github.com/sooperset/mcp-atlassian) (5), [Flagsmith](https://github.com/Flagsmith/flagsmith) (3), [dlt](https://github.com/dlt-hub/dlt) (3), and [Switch](https://github.com/sandbox-quantum/switch) (3).
-- Recent bug fixes awaiting review in [Chatbox](https://github.com/chatboxai/chatbox), [Zellij](https://github.com/zellij-org/zellij), [Radix Primitives](https://github.com/radix-ui/primitives), [UnoCSS](https://github.com/unocss/unocss), [espanso](https://github.com/espanso/espanso), [tig](https://github.com/jonas/tig), [ESPHome](https://github.com/esphome/esphome), [pendulum](https://github.com/python-pendulum/pendulum), [zarr-python](https://github.com/zarr-developers/zarr-python), [es-toolkit](https://github.com/toss/es-toolkit), [direnv](https://github.com/direnv/direnv), [JavaParser](https://github.com/javaparser/javaparser), and [ultrajson](https://github.com/ultrajson/ultrajson).
-- Also open: [vLLM](https://github.com/vllm-project/vllm), [Transformers](https://github.com/huggingface/transformers), [Aider](https://github.com/Aider-AI/aider), [DSPy](https://github.com/stanfordnlp/dspy), [TypeChat](https://github.com/microsoft/TypeChat), [Sentry Python](https://github.com/getsentry/sentry-python), [Reflex](https://github.com/reflex-dev/reflex), [LLM](https://github.com/simonw/llm), and [9Router](https://github.com/decolua/9router).
+- 125 open PRs in public upstream repos as of December 12, including [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) (35), [Payload](https://github.com/payloadcms/payload) (5), [MCP Atlassian](https://github.com/sooperset/mcp-atlassian) (5), [LLM OpenRouter](https://github.com/simonw/llm-openrouter) (4), [Flagsmith](https://github.com/Flagsmith/flagsmith) (3), [dlt](https://github.com/dlt-hub/dlt) (3), [Switch](https://github.com/sandbox-quantum/switch) (3), and [9Router](https://github.com/decolua/9router) (3).
+- Recent bug fixes awaiting review in [Chatbox](https://github.com/chatboxai/chatbox), [Zellij](https://github.com/zellij-org/zellij), [espanso](https://github.com/espanso/espanso), [tig](https://github.com/jonas/tig), [ESPHome](https://github.com/esphome/esphome), [pendulum](https://github.com/python-pendulum/pendulum), [zarr-python](https://github.com/zarr-developers/zarr-python), [direnv](https://github.com/direnv/direnv), [JavaParser](https://github.com/javaparser/javaparser), and [Watson](https://github.com/jmaupetit/Watson).
+- Also open: [vLLM](https://github.com/vllm-project/vllm), [Aider](https://github.com/Aider-AI/aider), [DSPy](https://github.com/stanfordnlp/dspy), [Reflex](https://github.com/reflex-dev/reflex), [Serena](https://github.com/oraios/serena), and [LLM](https://github.com/simonw/llm).
 
 **Earlier**
 - [Wurst7](https://github.com/Wurst-Imperium/Wurst7) (1.4k stars): 4 merged feature and bugfix PRs.
