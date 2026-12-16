@@ -68,10 +68,10 @@ I care more about knowing things deeply than having a long list of logos on my p
 
 ## Open source
 
-137 pull requests merged across 27 public repos since November 2026 (200 in total across 43 repos). [GitHub merge list](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ATejasLamba2006+is%3Amerged).
+147 pull requests merged across 31 public repos since November 2026 (238 in total across 51 repos owned by others). [GitHub merge list](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ATejasLamba2006+is%3Amerged).
 
 **RAG, research, and agent runtimes (merged)**
-- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) (9.8k stars): 74 merged PRs across downloader egress policy, log redaction, SQLCipher, and RAG indexing. 35 open, 1 with maintainer approval.
+- [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) (9.8k stars): 80 merged PRs across downloader egress policy, log redaction, SQLCipher, and RAG indexing. 29 open, 1 with maintainer approval.
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) (8.3k stars): 10 merged PRs cutting 12,279 false loop-guard errors across 964 session traces, plus Hermes gateway/cron CWD isolation, JSONL tail-read filtering, `absent_tool` learning, and Windows launcher fixes.
 - [microsoft/TypeChat](https://github.com/microsoft/TypeChat) (8.7k stars): [PR #542](https://github.com/microsoft/TypeChat/pull/542) kept literal `__proto__` fields in validated JSON and stripped nulls inside nested arrays.
 - [deepset-ai/haystack](https://github.com/deepset-ai/haystack) (27.1k stars): Added danda (`U+0964`, `U+0965`) sentence boundary support so Hindi, Marathi, and Bengali documents split into chunks.
@@ -96,11 +96,14 @@ I care more about knowing things deeply than having a long list of logos on my p
 - [lestercorderomurillo/macos-tahoe-liquid-kde](https://github.com/lestercorderomurillo/macos-tahoe-liquid-kde) (351 stars): Launcher search results can be dragged onto the Dock, and Control Center skips null tray children when collecting glyphs.
 - [miniflux/v2](https://github.com/miniflux/v2) (10k stars): The Matrix integration now logs out after each push, so the bot account stops collecting one new device per notification.
 - [inducer/pudb](https://github.com/inducer/pudb) (3.3k stars): `pudb.pm()` falls back to the last unhandled exception, so it opens the debugger from `sys.excepthook` and the REPL.
+- [quantizor/markdown-to-jsx](https://github.com/quantizor/markdown-to-jsx) (2.4k stars): [PR #929](https://github.com/quantizor/markdown-to-jsx/pull/929) kept text after a closing HTML tag when the next line starts another HTML block.
+- [nicfit/eyeD3](https://github.com/nicfit/eyeD3) (643 stars): [PR #719](https://github.com/nicfit/eyeD3/pull/719) made the classic plugin print the copyright (`TCOP`) and encoded-by (`TENC`) frames.
+- [callowayproject/bump-my-version](https://github.com/callowayproject/bump-my-version) (638 stars): [PR #480](https://github.com/callowayproject/bump-my-version/pull/480) stopped `project.version` being skipped when the serialize format changes between runs.
 - [Teekeks/pyTwitchAPI](https://github.com/Teekeks/pyTwitchAPI): `SharedChatOnlyCurrent` stopped blocking every chat command outside shared chat.
 - [heymrun/heym](https://github.com/heymrun/heym) (1.9k stars), [BistaDinesh03/critique](https://github.com/BistaDinesh03/critique) (20 merged PRs), [pgalko/BambooAI](https://github.com/pgalko/BambooAI).
 
 **Open PRs**
-- 125 open PRs in public upstream repos as of December 12, including [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) (35), [Payload](https://github.com/payloadcms/payload) (5), [MCP Atlassian](https://github.com/sooperset/mcp-atlassian) (5), [LLM OpenRouter](https://github.com/simonw/llm-openrouter) (4), [Flagsmith](https://github.com/Flagsmith/flagsmith) (3), [dlt](https://github.com/dlt-hub/dlt) (3), [Switch](https://github.com/sandbox-quantum/switch) (3), and [9Router](https://github.com/decolua/9router) (3).
+- 113 open PRs in public upstream repos as of December 16, including [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) (29), [Payload](https://github.com/payloadcms/payload) (5), [MCP Atlassian](https://github.com/sooperset/mcp-atlassian) (5), [LLM OpenRouter](https://github.com/simonw/llm-openrouter) (4), [Flagsmith](https://github.com/Flagsmith/flagsmith) (3), [dlt](https://github.com/dlt-hub/dlt) (3), [Switch](https://github.com/sandbox-quantum/switch) (3), and [9Router](https://github.com/decolua/9router) (3).
 - Recent bug fixes awaiting review in [Chatbox](https://github.com/chatboxai/chatbox), [Zellij](https://github.com/zellij-org/zellij), [espanso](https://github.com/espanso/espanso), [tig](https://github.com/jonas/tig), [ESPHome](https://github.com/esphome/esphome), [pendulum](https://github.com/python-pendulum/pendulum), [zarr-python](https://github.com/zarr-developers/zarr-python), [direnv](https://github.com/direnv/direnv), [JavaParser](https://github.com/javaparser/javaparser), and [Watson](https://github.com/jmaupetit/Watson).
 - Also open: [vLLM](https://github.com/vllm-project/vllm), [Aider](https://github.com/Aider-AI/aider), [DSPy](https://github.com/stanfordnlp/dspy), [Reflex](https://github.com/reflex-dev/reflex), [Serena](https://github.com/oraios/serena), and [LLM](https://github.com/simonw/llm).
 
