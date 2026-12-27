@@ -1,14 +1,14 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=180&section=header&text=Tejas%20Lamba&fontColor=ffffff&fontSize=36&fontAlignY=38&desc=backend%20%2B%20ai%20engineer&descAlignY=58&descSize=16)
+![header](https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=180&section=header&text=Tejas%20Lamba&fontColor=ffffff&fontSize=36&fontAlignY=38&desc=backend%20%2B%20ai%20%2B%20web%20developer&descAlignY=58&descSize=16)
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=800&color=7C3AED&center=true&vCenter=true&width=520&lines=Backend+and+AI+engineer;Forward+Deployed+Engineer+%40+CallKaro;Reverse-engineering+AI+agent+runtimes;I+ship+things+that+work)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2500&pause=800&color=7C3AED&center=true&vCenter=true&width=520&lines=Backend%2C+AI+and+web+developer;Forward+Deployed+Engineer+%40+CallKaro;Reverse-engineering+AI+agent+runtimes;I+ship+things+that+work)](https://git.io/typing-svg)
 
 [![Profile views](https://komarev.com/ghpvc/?username=TejasLamba2006&color=7c3aed&style=flat-square&label=profile+views)](https://github.com/TejasLamba2006)
 
 </div>
 
-I build backend systems, edge AI pipelines, and developer tooling. Currently a Forward Deployed Engineer intern at CallKaro AI, where I build and debug multilingual voice agents handling live calls in 20+ languages (awarded the CEO Spot Award in Nov 2026). Before that, I wrote embedded AI firmware on STM32U5 microcontrollers and real-time NPU computer vision pipelines on the STM32MP257 at STMicroelectronics, and shipped fintech backend APIs at Rudescore. Finishing a B.Tech in CSE (AI/ML specialization, class of 2027).
+I build web apps, backend systems, edge AI pipelines, and developer tooling. Currently a Forward Deployed Engineer intern at CallKaro AI, where I build and debug multilingual voice agents handling live calls in 20+ languages (awarded the CEO Spot Award in Nov 2026). Before that, I wrote embedded AI firmware on STM32U5 microcontrollers and real-time NPU computer vision pipelines on the STM32MP257 at STMicroelectronics, and shipped fintech backend APIs at Rudescore. Finishing a B.Tech in CSE (AI/ML specialization, class of 2027).
 
 I care more about knowing things deeply than having a long list of logos on my profile. That said, here are the logos.
 
@@ -68,7 +68,7 @@ I care more about knowing things deeply than having a long list of logos on my p
 
 ## Open source
 
-174 pull requests merged across 53 public repos since November 2026, 89 of them in December (237 in total across 69 repos outside my account). [GitHub merge list](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ATejasLamba2006+is%3Amerged).
+180 pull requests merged across 57 public repos since November 2026, 95 of them in December (243 in total across 73 repos outside my account). [GitHub merge list](https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3ATejasLamba2006+is%3Amerged).
 
 **RAG, research, and agent runtimes (merged)**
 - [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) (9.9k stars): 81 merged PRs across downloader egress policy, log redaction, SQLCipher, and RAG indexing. 28 open, 1 with maintainer approval.
@@ -90,7 +90,7 @@ I care more about knowing things deeply than having a long list of logos on my p
 - [python-social-auth/social-core](https://github.com/python-social-auth/social-core): The generated username survives when a partial pipeline resumes.
 - [marimo-team/marimo](https://github.com/marimo-team/marimo) (24.1k stars): Rejected out-of-range `--port` values up front.
 - [huggingface/huggingface_hub](https://github.com/huggingface/huggingface_hub) (4.2k stars): Added `diff_url` to `DiscussionWithDetails` and updated `hf discussions diff` to fetch it when inline diffs are omitted.
-- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) (6.2k stars): Kept Confluence macro parameters out of exported Markdown.
+- [sooperset/mcp-atlassian](https://github.com/sooperset/mcp-atlassian) (6.2k stars): 3 merged PRs, including keeping Confluence macro parameters out of exported Markdown.
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) (3.7k stars): 2 merged PRs. Shared Drive files now copy into the My Drive root, and `get_gmail_thread_content` can list a thread's messages without downloading their bodies.
 - [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) (2.4k stars): 6 merged PRs covering model discovery, download timeouts, live ingest cleanup, client IP handling, certifi CA loading, and which Gemini errors are worth a retry.
 - [lestercorderomurillo/macos-tahoe-liquid-kde](https://github.com/lestercorderomurillo/macos-tahoe-liquid-kde) (421 stars): 5 merged PRs. The theme watcher's memory went from 69 MB to 28 MB, launcher search results can be dragged onto the Dock, and Docks on other screens stay still when an app opens.
@@ -116,7 +116,7 @@ I care more about knowing things deeply than having a long list of logos on my p
 - [mxsm/rocketmq-rust](https://github.com/mxsm/rocketmq-rust) (1.6k stars), [tomasz-tomczyk/crit](https://github.com/tomasz-tomczyk/crit) (1.5k stars), [mpc-qt/mpc-qt](https://github.com/mpc-qt/mpc-qt) (1.2k stars), [openng-org/optimus-ui](https://github.com/openng-org/optimus-ui), [shish/shimmie2](https://github.com/shish/shimmie2), [ollama4j/ollama4j](https://github.com/ollama4j/ollama4j), [rasonyang/freesbc](https://github.com/rasonyang/freesbc), [contao/contao](https://github.com/contao/contao), [mondoohq/mql](https://github.com/mondoohq/mql), [collectiveaccess/providence](https://github.com/collectiveaccess/providence), [pleaseai/shunt](https://github.com/pleaseai/shunt), and [krystianokris/aura-domu](https://github.com/krystianokris/aura-domu): one fix each.
 
 **Open PRs**
-- 173 open PRs in 124 public upstream repos as of December 27, including [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) (28), [Payload](https://github.com/payloadcms/payload) (5), [MCP Atlassian](https://github.com/sooperset/mcp-atlassian) (3), [LLM OpenRouter](https://github.com/simonw/llm-openrouter) (3), [Flagsmith](https://github.com/Flagsmith/flagsmith) (3), and [Switch](https://github.com/sandbox-quantum/switch) (3).
+- 194 open PRs in 148 public upstream repos as of December 28, including [Local Deep Research](https://github.com/LearningCircuit/local-deep-research) (28), [Payload](https://github.com/payloadcms/payload) (5), [LLM OpenRouter](https://github.com/simonw/llm-openrouter) (3), [Flagsmith](https://github.com/Flagsmith/flagsmith) (3), [Switch](https://github.com/sandbox-quantum/switch) (3), and [Strands Agents](https://github.com/strands-agents/harness-sdk) (2).
 - Bug fixes awaiting review in [Chatbox](https://github.com/chatboxai/chatbox), [Zellij](https://github.com/zellij-org/zellij), [WezTerm](https://github.com/wezterm/wezterm), [espanso](https://github.com/espanso/espanso), [beets](https://github.com/beetbox/beets), [pendulum](https://github.com/python-pendulum/pendulum), [zarr-python](https://github.com/zarr-developers/zarr-python), and [direnv](https://github.com/direnv/direnv).
 - Also open: [vLLM](https://github.com/vllm-project/vllm), [Cline](https://github.com/cline/cline), [Aider](https://github.com/Aider-AI/aider), [DSPy](https://github.com/stanfordnlp/dspy), [Backstage](https://github.com/backstage/backstage), [Serena](https://github.com/oraios/serena), and [LLM](https://github.com/simonw/llm).
 
@@ -195,13 +195,13 @@ Open source maintenance, hackathon culture, reverse-engineering runtimes, and bu
 
 ```
 $ whoami
-tejas, backend + ai engineer
+tejas, backend + ai + web developer
 
 $ currently
 FDE intern @ CallKaro AI, building & shipping
 
 $ status
-open to backend & AI roles
+open to backend, AI and web roles, plus freelance work
 ```
 
 <div align="center">
